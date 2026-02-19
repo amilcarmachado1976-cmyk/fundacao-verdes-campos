@@ -1,0 +1,85 @@
+{
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Esperança Perdida (Versão Original)",
+      "filename": "ESPERANCA PERDIDA-Pedro MACHADO.mpeg",
+      "duration": "4:32",
+      "theme": "Reflexão Social",
+      "description": "Composição de Pedro Afonso Machado sobre esperança e desafios sociais",
+      "lyrics": ""
+    },
+    {
+      "id": 2,
+      "title": "Esperança Perdida (Versão SUNO - Voz)",
+      "filename": "ESPERANCA PERDIDA-Pedro MACHADO-VOZ do SUNO.mpeg",
+      "duration": "3:45",
+      "theme": "Reflexão Social",
+      "description": "Versão com voz gerada pela tecnologia SUNO",
+      "lyrics": ""
+    },
+    {
+      "id": 3,
+      "title": "Hino ao Biriba",
+      "filename": "HINO AO BIRIBA.mpeg",
+      "duration": "4:15",
+      "theme": "Memória Histórica",
+      "description": "Homenagem ao mentor e dirigente da EMOPESCA",
+      "lyrics": ""
+    },
+    {
+      "id": 4,
+      "title": "Joana",
+      "filename": "JOANA.mpeg",
+      "duration": "3:28",
+      "theme": "Empoderamento Feminino",
+      "description": "Manual de economia política para o povo - versão original",
+      "lyrics": ""
+    },
+    {
+      "id": 5,
+      "title": "Joana (Versão SUNO)",
+      "filename": "JOANA_versão SUNO.mpeg",
+      "duration": "3:55",
+      "theme": "Empoderamento Feminino",
+      "description": "Versão moderna da música clássica com arranjos atualizados",
+      "lyrics": ""
+    },
+    {
+      "id": 6,
+      "title": "Macany",
+      "filename": "MACANY.mpeg",
+      "duration": "3:30",
+      "theme": "Cultura Local",
+      "description": "Música que celebra a cultura e tradições locais",
+      "lyrics": ""
+    },
+    {
+      "id": 7,
+      "title": "Mulher da Rua (Versão SUNO)",
+      "filename": "MULHER DA RUA-Pedro MACHADO-Versão SUNO.mpeg",
+      "duration": "4:10",
+      "theme": "Realidade Social",
+      "description": "Composição que aborda os desafios das mulheres na sociedade",
+      "lyrics": ""
+    },
+    {
+      "id": 8,
+      "title": "O Desafio que Vem de Novo (Versão SUNO)",
+      "filename": "O DESAFIO QUE VEM DE NOVO-Versão SUNO.mpeg",
+      "duration": "3:40",
+      "theme": "Esperança e Futuro",
+      "description": "Mensagem de esperança e determinação para enfrentar novos desafios",
+      "lyrics": ""
+    },
+    {
+      "id": 9,
+      "title": "Pescador",
+      "filename": "PESCADOR.mpeg",
+      "duration": "4:20",
+      "theme": "Economia Local",
+      "description": "Homenagem aos trabalhadores do mar e da pesca",
+      "lyrics": ""
+    }
+  ]
+}

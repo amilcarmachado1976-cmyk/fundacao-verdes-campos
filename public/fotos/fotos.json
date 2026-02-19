@@ -1,0 +1,60 @@
+{
+  "galeria": [
+    {
+      "id": 1,
+      "filename": "pedro-machado-jovem.jpg",
+      "title": "Pedro Machado na Juventude",
+      "description": "Período em que compôs Verdes Campos",
+      "ano": "1980",
+      "categoria": "biografia"
+    },
+    {
+      "id": 2,
+      "filename": "emopesca.jpg",
+      "title": "Tempo na EMOPESCA",
+      "description": "Pedro Machado como Diretor da EMOPESCA",
+      "ano": "1985",
+      "categoria": "biografia"
+    },
+    {
+      "id": 3,
+      "filename": "macuse.jpg",
+      "title": "Herói de Macuse",
+      "description": "Período dos ataques da RENAMO",
+      "ano": "1985",
+      "categoria": "biografia"
+    },
+    {
+      "id": 4,
+      "filename": "nacala.jpg",
+      "title": "Magistrado em Nacala",
+      "description": "Como Juiz Eleito",
+      "ano": "1990",
+      "categoria": "biografia"
+    },
+    {
+      "id": 5,
+      "filename": "atual.jpg",
+      "title": "Pedro Machado Hoje",
+      "description": "Em Quelimane, Zambézia",
+      "ano": "2025",
+      "categoria": "biografia"
+    }
+  ],
+  "documentos": [
+    {
+      "id": 1,
+      "filename": "procuracao.jpg",
+      "title": "Procuração Registrada",
+      "description": "Documento registrado em 09/11/2021 na Conservatória dos Registos e Notariado de Nacala-Porto",
+      "tipo": "legal"
+    },
+    {
+      "id": 2,
+      "filename": "bilhete-identidade.jpg",
+      "title": "Bilhete de Identidade",
+      "description": "BI 0301307040191F emitido em 01/04/2014",
+      "tipo": "legal"
+    }
+  ]
+}

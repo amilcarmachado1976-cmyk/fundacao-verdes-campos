@@ -1,0 +1,103 @@
+﻿{
+    "videos": [
+        {
+            "id": 1,
+            "title": "Esperança Perdida (Versão Original)",
+            "filename": "esperanca-perdida-versao-original.mp4",
+            "thumbnail": "esperanca-perdida-versao-original.jpg",
+            "duration": "6:32",
+            "description": "Versão original de Esperança Perdida",
+            "theme": "Reflexão Social",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 2,
+            "title": "Esperança Perdida (Versão SUNO - Voz)",
+            "filename": "esperanca-perdida-versao-suno.mp4",
+            "thumbnail": "esperanca-perdida-versao-suno.jpg",
+            "duration": "6:32",
+            "description": "Versão SUNO de Esperança Perdida",
+            "theme": "Reflexão Social",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 3,
+            "title": "Hino ao Biriba",
+            "filename": "hino-ao-biriba.mp4",
+            "thumbnail": "hino-ao-biriba.jpg",
+            "duration": "5:50",
+            "description": "Hino ao Biriba - celebrando a comunidade",
+            "theme": "Memória Histórica",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 4,
+            "title": "Joana",
+            "filename": "joana.mp4",
+            "thumbnail": "joana.jpg",
+            "duration": "5:35",
+            "description": "Joana - versão original",
+            "theme": "Empoderamento Feminino",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 5,
+            "title": "Joana (Versão SUNO)",
+            "filename": "joana-versao-suno.mp4",
+            "thumbnail": "joana-versao-suno.jpg",
+            "duration": "5:35",
+            "description": "Joana - versão SUNO",
+            "theme": "Empoderamento Feminino",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 6,
+            "title": "Macany",
+            "filename": "macany.mp4",
+            "thumbnail": "macany.jpg",
+            "duration": "3:14",
+            "description": "Macany - história e resistência",
+            "theme": "Resistência Cultural",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 7,
+            "title": "Mulher da Rua (Versão SUNO)",
+            "filename": "mulher-da-rua-versao-suno.mp4",
+            "thumbnail": "mulher-da-rua-versao-suno.jpg",
+            "duration": "4:47",
+            "description": "Mulher da Rua - versão SUNO",
+            "theme": "Dignidade e Solidariedade",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 8,
+            "title": "O Desafio que Vem de Novo (Versão SUNO)",
+            "filename": "o-desafio-que-vem-de-novo-versao-suno.mp4",
+            "thumbnail": "o-desafio-que-vem-de-novo-versao-suno.jpg",
+            "duration": "3:10",
+            "description": "O Desafio que Vem de Novo - versão SUNO",
+            "theme": "Inspiração e Esperança",
+            "ano": "2026",
+            "categoria": "musica"
+        },
+        {
+            "id": 9,
+            "title": "Pescador",
+            "filename": "pescador.mp4",
+            "thumbnail": "pescador.jpg",
+            "duration": "4:25",
+            "description": "Pescador - a vida no rio",
+            "theme": "Conexão com a Natureza",
+            "ano": "2026",
+            "categoria": "musica"
+        }
+    ]
+}

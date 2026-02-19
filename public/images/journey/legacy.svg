@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bgGradLeg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1200;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2a1e00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d0900;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGradLeg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F4C430;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5A800;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="windowLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F4C430;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#F4A800;stop-opacity:0.1" />
+    </linearGradient>
+    <radialGradient id="glowCenter" cx="50%" cy="60%" r="40%">
+      <stop offset="0%" style="stop-color:#F4C430;stop-opacity:0.25" />
+      <stop offset="100%" style="stop-color:#F4C430;stop-opacity:0" />
+    </radialGradient>
+    <radialGradient id="candleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#F4C430;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#F4C430;stop-opacity:0" />
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="textGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Dark warm background -->
+  <rect width="800" height="400" fill="url(#bgGradLeg)"/>
+
+  <!-- Golden center glow -->
+  <ellipse cx="400" cy="250" rx="280" ry="180" fill="url(#glowCenter)"/>
+
+  <!-- Church / chapel architecture - arched windows background -->
+  <!-- Large center arch -->
+  <rect x="320" y="80" width="160" height="250" fill="#1a0f00" opacity="0.7"/>
+  <ellipse cx="400" cy="80" rx="80" ry="50" fill="#1a0f00" opacity="0.7"/>
+  <!-- Window light -->
+  <rect x="330" y="90" width="140" height="220" fill="url(#windowLight)" opacity="0.6"/>
+  <ellipse cx="400" cy="90" rx="70" ry="42" fill="url(#windowLight)" opacity="0.6"/>
+
+  <!-- Side arches -->
+  <rect x="140" y="130" width="100" height="180" fill="#1a0f00" opacity="0.5"/>
+  <ellipse cx="190" cy="130" rx="50" ry="32" fill="#1a0f00" opacity="0.5"/>
+  <rect x="148" y="140" width="84" height="160" fill="url(#windowLight)" opacity="0.35"/>
+
+  <rect x="560" y="130" width="100" height="180" fill="#1a0f00" opacity="0.5"/>
+  <ellipse cx="610" cy="130" rx="50" ry="32" fill="#1a0f00" opacity="0.5"/>
+  <rect x="568" y="140" width="84" height="160" fill="url(#windowLight)" opacity="0.35"/>
+
+  <!-- Cross on top -->
+  <rect x="393" y="20" width="14" height="50" rx="2" fill="#F4C430" opacity="0.8"/>
+  <rect x="378" y="30" width="44" height="10" rx="2" fill="#F4C430" opacity="0.8"/>
+
+  <!-- Guitar silhouette -->
+  <g transform="translate(480, 80)" opacity="0.85">
+    <!-- Guitar neck -->
+    <rect x="38" y="-30" width="12" height="150" rx="6" fill="#8B4513" opacity="0.9"/>
+    <!-- Guitar body upper bout -->
+    <ellipse cx="44" cy="135" rx="35" ry="30" fill="#A0522D" opacity="0.9"/>
+    <!-- Guitar body lower bout -->
+    <ellipse cx="44" cy="175" rx="45" ry="40" fill="#8B4513" opacity="0.9"/>
+    <!-- Guitar waist -->
+    <rect x="16" y="148" width="56" height="20" fill="#8B4513" opacity="0.9"/>
+    <!-- Sound hole -->
+    <circle cx="44" cy="155" r="14" fill="#2a1000" opacity="0.8"/>
+    <circle cx="44" cy="155" r="10" fill="none" stroke="#F4C430" stroke-width="1.5" opacity="0.6"/>
+    <!-- Strings -->
+    <line x1="42" y1="-30" x2="42" y2="200" stroke="#F4C430" stroke-width="0.8" opacity="0.5"/>
+    <line x1="44" y1="-30" x2="44" y2="200" stroke="#F4C430" stroke-width="0.8" opacity="0.5"/>
+    <line x1="46" y1="-30" x2="46" y2="200" stroke="#F4C430" stroke-width="0.8" opacity="0.5"/>
+    <line x1="39" y1="-30" x2="39" y2="200" stroke="#F4C430" stroke-width="0.8" opacity="0.4"/>
+    <line x1="49" y1="-30" x2="49" y2="200" stroke="#F4C430" stroke-width="0.8" opacity="0.4"/>
+    <line x1="36" y1="-30" x2="36" y2="200" stroke="#F4C430" stroke-width="0.8" opacity="0.3"/>
+    <!-- Tuning pegs -->
+    <circle cx="30" cy="-25" r="5" fill="#F4C430" opacity="0.7"/>
+    <circle cx="58" cy="-25" r="5" fill="#F4C430" opacity="0.7"/>
+    <circle cx="30" cy="-10" r="5" fill="#F4C430" opacity="0.7"/>
+    <circle cx="58" cy="-10" r="5" fill="#F4C430" opacity="0.7"/>
+    <circle cx="30" cy="5" r="5" fill="#F4C430" opacity="0.7"/>
+    <circle cx="58" cy="5" r="5" fill="#F4C430" opacity="0.7"/>
+  </g>
+
+  <!-- Open book / hymn book -->
+  <g transform="translate(200, 200)" opacity="0.9">
+    <!-- Left page -->
+    <path d="M0,0 Q-5,60 0,110 L80,100 L80,0 Z" fill="#f5f0e0" opacity="0.9"/>
+    <!-- Right page -->
+    <path d="M80,0 L80,100 L160,110 Q165,60 160,0 Z" fill="#ece5d0" opacity="0.9"/>
+    <!-- Book spine -->
+    <rect x="77" y="0" width="6" height="100" rx="3" fill="#8B4513" opacity="0.8"/>
+    <!-- Text lines left page -->
+    <line x1="15" y1="20" x2="70" y2="18" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <line x1="15" y1="30" x2="70" y2="28" stroke="#8B6914" stroke-width="1" opacity="0.4"/>
+    <line x1="15" y1="40" x2="70" y2="38" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <line x1="15" y1="50" x2="70" y2="48" stroke="#8B6914" stroke-width="1" opacity="0.4"/>
+    <line x1="15" y1="60" x2="70" y2="58" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <line x1="15" y1="70" x2="70" y2="68" stroke="#8B6914" stroke-width="1" opacity="0.4"/>
+    <line x1="15" y1="80" x2="70" y2="78" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <!-- Text lines right page -->
+    <line x1="90" y1="20" x2="145" y2="18" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <line x1="90" y1="30" x2="145" y2="28" stroke="#8B6914" stroke-width="1" opacity="0.4"/>
+    <line x1="90" y1="40" x2="145" y2="38" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <line x1="90" y1="50" x2="145" y2="48" stroke="#8B6914" stroke-width="1" opacity="0.4"/>
+    <line x1="90" y1="60" x2="145" y2="58" stroke="#8B6914" stroke-width="1.5" opacity="0.5"/>
+    <!-- Musical notes on right page -->
+    <text x="90" y="75" font-family="serif" font-size="18" fill="#2a6a2a" opacity="0.7">♪ ♫</text>
+  </g>
+
+  <!-- Floating musical notes -->
+  <text x="80" y="120" font-family="serif" font-size="36" fill="#F4C430" opacity="0.6" transform="rotate(-15, 80, 120)">♪</text>
+  <text x="150" y="80" font-family="serif" font-size="24" fill="#F4C430" opacity="0.4" transform="rotate(10, 150, 80)">♫</text>
+  <text x="650" y="100" font-family="serif" font-size="30" fill="#F4C430" opacity="0.5" transform="rotate(8, 650, 100)">♪</text>
+  <text x="700" y="160" font-family="serif" font-size="20" fill="#F4C430" opacity="0.35" transform="rotate(-12, 700, 160)">♫</text>
+  <text x="350" y="60" font-family="serif" font-size="22" fill="#F4C430" opacity="0.4" transform="rotate(5, 350, 60)">♪</text>
+
+  <!-- Candles at bottom -->
+  <g transform="translate(100, 290)" opacity="0.9">
+    <rect x="0" y="0" width="12" height="60" rx="3" fill="#f5f0e0" opacity="0.95"/>
+    <!-- Flame -->
+    <ellipse cx="6" cy="-8" rx="5" ry="10" fill="#F4C430" opacity="0.9"/>
+    <ellipse cx="6" cy="-10" rx="3" ry="6" fill="#ffffff" opacity="0.8"/>
+    <!-- Glow -->
+    <ellipse cx="6" cy="-5" rx="20" ry="20" fill="url(#candleGlow)" filter="url(#blur)"/>
+  </g>
+
+  <g transform="translate(680, 300)" opacity="0.9">
+    <rect x="0" y="0" width="10" height="50" rx="3" fill="#f5f0e0" opacity="0.95"/>
+    <ellipse cx="5" cy="-7" rx="4" ry="8" fill="#F4C430" opacity="0.9"/>
+    <ellipse cx="5" cy="-9" rx="2.5" ry="5" fill="#ffffff" opacity="0.8"/>
+    <ellipse cx="5" cy="-4" rx="16" ry="16" fill="url(#candleGlow)" filter="url(#blur)"/>
+  </g>
+
+  <!-- Floor/ground -->
+  <rect x="0" y="350" width="800" height="50" fill="#1a0a00" opacity="0.8"/>
+
+  <!-- Gold banner top and bottom -->
+  <rect x="0" y="0" width="800" height="5" fill="url(#goldGradLeg)"/>
+  <rect x="0" y="395" width="800" height="5" fill="url(#goldGradLeg)"/>
+
+  <!-- Title text -->
+  <text x="400" y="370" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#F4C430" text-anchor="middle" opacity="0.95" filter="url(#textGlow)">PASTOR E COMPOSITOR</text>
+  <text x="400" y="390" font-family="Georgia, serif" font-size="12" fill="#e0c060" text-anchor="middle" opacity="0.75">Fé · Arte · Desenvolvimento Nacional</text>
+
+  <!-- Dove silhouette -->
+  <g transform="translate(40, 30)" opacity="0.4">
+    <path d="M0,20 Q10,-5 30,0 Q20,5 25,15 Q15,12 0,20 Z" fill="white"/>
+    <path d="M25,15 Q40,5 50,10 Q45,15 35,18 Q30,18 25,15 Z" fill="white"/>
+    <path d="M15,22 Q25,35 20,45" stroke="white" stroke-width="2" fill="none"/>
+  </g>
+</svg>

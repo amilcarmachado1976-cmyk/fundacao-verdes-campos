@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2d2d44;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="truckGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a4a6a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a2a4a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F4C430;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E5A800;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a3a5c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d5a3a;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="75%" cy="25%" r="30%">
+      <stop offset="0%" style="stop-color:#F4C430;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#F4C430;stop-opacity:0" />
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="800" height="400" fill="url(#skyGrad)"/>
+
+  <!-- Sun glow -->
+  <circle cx="600" cy="100" r="120" fill="url(#sunGlow)"/>
+
+  <!-- Sun -->
+  <circle cx="600" cy="80" r="35" fill="#F4C430" opacity="0.9"/>
+  <!-- Sun rays -->
+  <g stroke="#F4C430" stroke-width="2" opacity="0.6">
+    <line x1="600" y1="30" x2="600" y2="15"/>
+    <line x1="600" y1="130" x2="600" y2="145"/>
+    <line x1="550" y1="80" x2="535" y2="80"/>
+    <line x1="650" y1="80" x2="665" y2="80"/>
+    <line x1="565" y1="45" x2="554" y2="34"/>
+    <line x1="635" y1="115" x2="646" y2="126"/>
+    <line x1="635" y1="45" x2="646" y2="34"/>
+    <line x1="565" y1="115" x2="554" y2="126"/>
+  </g>
+
+  <!-- Mountains/hills background -->
+  <polygon points="0,280 120,180 250,230 350,160 480,210 600,150 720,190 800,170 800,400 0,400" fill="#2D5016" opacity="0.7"/>
+  <polygon points="0,320 80,260 180,290 280,240 400,270 520,230 650,260 750,240 800,260 800,400 0,400" fill="#1a3010" opacity="0.9"/>
+
+  <!-- Ground -->
+  <rect x="0" y="340" width="800" height="60" fill="#3a2a10" opacity="0.9"/>
+
+  <!-- Road -->
+  <polygon points="250,400 350,340 450,340 550,400" fill="#2a2a2a" opacity="0.8"/>
+  <polygon points="270,400 360,345 440,345 530,400" fill="#333333" opacity="0.6"/>
+  <!-- Road dashes -->
+  <rect x="388" y="360" width="24" height="6" rx="3" fill="#F4C430" opacity="0.7"/>
+  <rect x="388" y="375" width="24" height="6" rx="3" fill="#F4C430" opacity="0.7" transform="translate(0,10)"/>
+
+  <!-- Large truck body -->
+  <g filter="url(#shadow)">
+    <!-- Cargo trailer -->
+    <rect x="100" y="240" width="330" height="100" rx="8" fill="url(#truckGrad)"/>
+    <rect x="102" y="242" width="326" height="96" rx="6" fill="none" stroke="#5a5a7a" stroke-width="2" opacity="0.5"/>
+    <!-- Cargo lines -->
+    <line x1="200" y1="240" x2="200" y2="340" stroke="#5a5a7a" stroke-width="1.5" opacity="0.5"/>
+    <line x1="300" y1="240" x2="300" y2="340" stroke="#5a5a7a" stroke-width="1.5" opacity="0.5"/>
+    <line x1="340" y1="240" x2="340" y2="340" stroke="#5a5a7a" stroke-width="1.5" opacity="0.5"/>
+
+    <!-- Truck cab -->
+    <rect x="420" y="255" width="140" height="85" rx="10" fill="#3a3a5a"/>
+    <!-- Cab roof sweep -->
+    <path d="M420,255 Q450,230 520,235 Q560,235 560,255 Z" fill="#4a4a6a"/>
+    <!-- Windshield -->
+    <rect x="435" y="260" width="90" height="50" rx="6" fill="#1a3a5a" opacity="0.8"/>
+    <line x1="480" y1="260" x2="480" y2="310" stroke="#2a4a6a" stroke-width="1.5" opacity="0.7"/>
+    <!-- Cab door line -->
+    <line x1="500" y1="260" x2="500" y2="340" stroke="#5a5a7a" stroke-width="1" opacity="0.5"/>
+    <!-- Door handle -->
+    <rect x="510" y="290" width="20" height="4" rx="2" fill="#8a8aaa" opacity="0.7"/>
+
+    <!-- Exhaust pipe -->
+    <rect x="555" y="230" width="8" height="35" rx="4" fill="#5a5a6a"/>
+    <!-- Exhaust smoke -->
+    <circle cx="559" cy="222" r="8" fill="#aaaaaa" opacity="0.2"/>
+    <circle cx="565" cy="210" r="10" fill="#aaaaaa" opacity="0.15"/>
+    <circle cx="558" cy="198" r="12" fill="#aaaaaa" opacity="0.1"/>
+
+    <!-- Wheels -->
+    <circle cx="180" cy="345" r="28" fill="#1a1a2a"/>
+    <circle cx="180" cy="345" r="18" fill="#2a2a3a" stroke="#8a8a9a" stroke-width="2"/>
+    <circle cx="180" cy="345" r="8" fill="#4a4a5a"/>
+
+    <circle cx="310" cy="345" r="28" fill="#1a1a2a"/>
+    <circle cx="310" cy="345" r="18" fill="#2a2a3a" stroke="#8a8a9a" stroke-width="2"/>
+    <circle cx="310" cy="345" r="8" fill="#4a4a5a"/>
+
+    <circle cx="460" cy="345" r="28" fill="#1a1a2a"/>
+    <circle cx="460" cy="345" r="18" fill="#2a2a3a" stroke="#8a8a9a" stroke-width="2"/>
+    <circle cx="460" cy="345" r="8" fill="#4a4a5a"/>
+
+    <circle cx="530" cy="345" r="26" fill="#1a1a2a"/>
+    <circle cx="530" cy="345" r="16" fill="#2a2a3a" stroke="#8a8a9a" stroke-width="2"/>
+    <circle cx="530" cy="345" r="7" fill="#4a4a5a"/>
+
+    <!-- Headlights -->
+    <rect x="555" y="285" width="22" height="12" rx="4" fill="#F4C430" opacity="0.8"/>
+    <rect x="556" y="286" width="20" height="10" rx="3" fill="#ffffff" opacity="0.6"/>
+
+    <!-- Tail lights -->
+    <rect x="100" y="285" width="12" height="20" rx="3" fill="#cc3333" opacity="0.8"/>
+  </g>
+
+  <!-- Cargo boxes on truck -->
+  <rect x="110" y="215" width="50" height="30" rx="4" fill="#8a6a2a" opacity="0.9"/>
+  <rect x="165" y="210" width="60" height="35" rx="4" fill="#6a8a2a" opacity="0.9"/>
+  <rect x="230" y="218" width="45" height="27" rx="4" fill="#8a4a2a" opacity="0.9"/>
+  <rect x="280" y="212" width="55" height="33" rx="4" fill="#2a6a8a" opacity="0.9"/>
+  <rect x="340" y="216" width="48" height="29" rx="4" fill="#8a8a2a" opacity="0.9"/>
+
+  <!-- Mining pickaxe icon (top left) -->
+  <g transform="translate(60, 60)" opacity="0.8">
+    <line x1="0" y1="40" x2="40" y2="0" stroke="#F4C430" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0,0 L15,-5 L20,10 L5,15 Z" fill="#F4C430" transform="translate(28,-5) rotate(45)"/>
+  </g>
+
+  <!-- Gold banner -->
+  <rect x="0" y="0" width="800" height="5" fill="url(#goldGrad)"/>
+  <rect x="0" y="395" width="800" height="5" fill="url(#goldGrad)"/>
+
+  <!-- Text label -->
+  <text x="400" y="130" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#F4C430" text-anchor="middle" opacity="0.9">EMPREENDEDOR DO POVO</text>
+  <text x="400" y="158" font-family="Georgia, serif" font-size="14" fill="#ffffff" text-anchor="middle" opacity="0.7">Comércio · Logística · Mineração</text>
+
+  <!-- Decorative line under text -->
+  <line x1="320" y1="168" x2="480" y2="168" stroke="#F4C430" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Stars -->
+  <circle cx="50" cy="50" r="1.5" fill="white" opacity="0.8"/>
+  <circle cx="120" cy="30" r="1" fill="white" opacity="0.6"/>
+  <circle cx="200" cy="60" r="1.5" fill="white" opacity="0.7"/>
+  <circle cx="350" cy="20" r="1" fill="white" opacity="0.5"/>
+  <circle cx="500" cy="40" r="1" fill="white" opacity="0.6"/>
+  <circle cx="700" cy="50" r="1.5" fill="white" opacity="0.8"/>
+  <circle cx="750" cy="25" r="1" fill="white" opacity="0.5"/>
+</svg>
